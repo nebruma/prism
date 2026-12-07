@@ -1,0 +1,361 @@
+/* Nebruma (auto dark/light) for Prism.js (palette v0.1.0) */
+/* Generated from @nebruma/palette — do not edit by hand. */
+
+:root {
+  color-scheme: dark;
+  --nebruma-bg: #0d0c16;
+  --nebruma-bg-inline: #16141f;
+  --nebruma-fg: #e4e2ee;
+  --nebruma-selection: #252b4d;
+  --nebruma-border: #2b273b;
+  --nebruma-line-highlight: #271935;
+  --nebruma-line-nr: #4a4462;
+  --nebruma-comment: #857fa2;
+  --nebruma-punct: #635d7f;
+  --nebruma-keyword: #c46cf0;
+  --nebruma-control: #22e6f2;
+  --nebruma-flow: #e57cf8;
+  --nebruma-exception: #ff5c7a;
+  --nebruma-function: #a6adff;
+  --nebruma-type: #ffe57a;
+  --nebruma-param: #ff85c8;
+  --nebruma-string: #74c7ff;
+  --nebruma-escape: #22e6f2;
+  --nebruma-number: #ffc263;
+  --nebruma-constant: #ffc263;
+  --nebruma-property: #6f9bff;
+  --nebruma-builtin: #ff9e64;
+  --nebruma-operator: #b3aecb;
+  --nebruma-variable: #e4e2ee;
+  --nebruma-tag: #c46cf0;
+  --nebruma-attr: #a6adff;
+  --nebruma-meta: #ff85c8;
+  --nebruma-heading: #ffc263;
+  --nebruma-link: #74c7ff;
+  --nebruma-added: #6cf2b8;
+  --nebruma-added-bg: #1a2c2d;
+  --nebruma-removed: #ff5c7a;
+  --nebruma-removed-bg: #2f1724;
+  --nebruma-changed: #ffe57a;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-nebruma="dark"]) {
+    color-scheme: light;
+    --nebruma-bg: #f5f3fa;
+    --nebruma-bg-inline: #ebe8f3;
+    --nebruma-fg: #26213a;
+    --nebruma-selection: #d9dcf2;
+    --nebruma-border: #cfcadf;
+    --nebruma-line-highlight: #e6d8f2;
+    --nebruma-line-nr: #9f99b4;
+    --nebruma-comment: #625c7d;
+    --nebruma-punct: #8a84a0;
+    --nebruma-keyword: #8a2fc2;
+    --nebruma-control: #00727c;
+    --nebruma-flow: #b0249f;
+    --nebruma-exception: #c81a48;
+    --nebruma-function: #6a4cd8;
+    --nebruma-type: #776300;
+    --nebruma-param: #b82a72;
+    --nebruma-string: #0b67a6;
+    --nebruma-escape: #00727c;
+    --nebruma-number: #935c00;
+    --nebruma-constant: #935c00;
+    --nebruma-property: #2f58d0;
+    --nebruma-builtin: #ad4a0c;
+    --nebruma-operator: #4a4560;
+    --nebruma-variable: #26213a;
+    --nebruma-tag: #8a2fc2;
+    --nebruma-attr: #6a4cd8;
+    --nebruma-meta: #b82a72;
+    --nebruma-heading: #935c00;
+    --nebruma-link: #0b67a6;
+    --nebruma-added: #06784f;
+    --nebruma-added-bg: #d4e2e2;
+    --nebruma-removed: #c81a48;
+    --nebruma-removed-bg: #efd5e1;
+    --nebruma-changed: #776300;
+  }
+}
+
+[data-nebruma="light"] {
+  color-scheme: light;
+  --nebruma-bg: #f5f3fa;
+  --nebruma-bg-inline: #ebe8f3;
+  --nebruma-fg: #26213a;
+  --nebruma-selection: #d9dcf2;
+  --nebruma-border: #cfcadf;
+  --nebruma-line-highlight: #e6d8f2;
+  --nebruma-line-nr: #9f99b4;
+  --nebruma-comment: #625c7d;
+  --nebruma-punct: #8a84a0;
+  --nebruma-keyword: #8a2fc2;
+  --nebruma-control: #00727c;
+  --nebruma-flow: #b0249f;
+  --nebruma-exception: #c81a48;
+  --nebruma-function: #6a4cd8;
+  --nebruma-type: #776300;
+  --nebruma-param: #b82a72;
+  --nebruma-string: #0b67a6;
+  --nebruma-escape: #00727c;
+  --nebruma-number: #935c00;
+  --nebruma-constant: #935c00;
+  --nebruma-property: #2f58d0;
+  --nebruma-builtin: #ad4a0c;
+  --nebruma-operator: #4a4560;
+  --nebruma-variable: #26213a;
+  --nebruma-tag: #8a2fc2;
+  --nebruma-attr: #6a4cd8;
+  --nebruma-meta: #b82a72;
+  --nebruma-heading: #935c00;
+  --nebruma-link: #0b67a6;
+  --nebruma-added: #06784f;
+  --nebruma-added-bg: #d4e2e2;
+  --nebruma-removed: #c81a48;
+  --nebruma-removed-bg: #efd5e1;
+  --nebruma-changed: #776300;
+}
+
+[data-nebruma="dark"] {
+  color-scheme: dark;
+  --nebruma-bg: #0d0c16;
+  --nebruma-bg-inline: #16141f;
+  --nebruma-fg: #e4e2ee;
+  --nebruma-selection: #252b4d;
+  --nebruma-border: #2b273b;
+  --nebruma-line-highlight: #271935;
+  --nebruma-line-nr: #4a4462;
+  --nebruma-comment: #857fa2;
+  --nebruma-punct: #635d7f;
+  --nebruma-keyword: #c46cf0;
+  --nebruma-control: #22e6f2;
+  --nebruma-flow: #e57cf8;
+  --nebruma-exception: #ff5c7a;
+  --nebruma-function: #a6adff;
+  --nebruma-type: #ffe57a;
+  --nebruma-param: #ff85c8;
+  --nebruma-string: #74c7ff;
+  --nebruma-escape: #22e6f2;
+  --nebruma-number: #ffc263;
+  --nebruma-constant: #ffc263;
+  --nebruma-property: #6f9bff;
+  --nebruma-builtin: #ff9e64;
+  --nebruma-operator: #b3aecb;
+  --nebruma-variable: #e4e2ee;
+  --nebruma-tag: #c46cf0;
+  --nebruma-attr: #a6adff;
+  --nebruma-meta: #ff85c8;
+  --nebruma-heading: #ffc263;
+  --nebruma-link: #74c7ff;
+  --nebruma-added: #6cf2b8;
+  --nebruma-added-bg: #1a2c2d;
+  --nebruma-removed: #ff5c7a;
+  --nebruma-removed-bg: #2f1724;
+  --nebruma-changed: #ffe57a;
+}
+
+code[class*="language-"],
+pre[class*="language-"] {
+  color: var(--nebruma-fg);
+  background: var(--nebruma-bg);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.9375em;
+  text-align: left;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  word-wrap: normal;
+  line-height: 1.55;
+  tab-size: 2;
+  hyphens: none;
+}
+
+pre[class*="language-"] {
+  padding: 1.1em 1.25em;
+  margin: 0.75em 0;
+  overflow: auto;
+  border-radius: 0.5rem;
+  border: 1px solid var(--nebruma-border);
+}
+
+:not(pre) > code[class*="language-"] {
+  background: var(--nebruma-bg-inline);
+  padding: 0.15em 0.35em;
+  border-radius: 0.3em;
+  white-space: normal;
+}
+
+code[class*="language-"]::selection,
+code[class*="language-"] *::selection,
+pre[class*="language-"]::selection,
+pre[class*="language-"] *::selection {
+  background: var(--nebruma-selection);
+}
+
+/* Line highlight & line numbers plugins */
+.line-highlight {
+  background: var(--nebruma-line-highlight);
+}
+
+.line-numbers .line-numbers-rows {
+  border-right-color: var(--nebruma-border);
+}
+
+.line-numbers-rows > span::before {
+  color: var(--nebruma-line-nr);
+}
+
+/* Tokens */
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: var(--nebruma-comment);
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: var(--nebruma-punct);
+}
+
+.token.namespace {
+  opacity: 0.8;
+}
+
+.token.keyword,
+.token.atrule,
+.token.rule {
+  color: var(--nebruma-keyword);
+  font-style: italic;
+}
+
+.token.keyword.control-flow {
+  color: var(--nebruma-control);
+  font-style: normal;
+}
+
+.token.keyword.module,
+.token.keyword.import {
+  color: var(--nebruma-flow);
+  font-style: normal;
+}
+
+.token.function,
+.token.function-variable,
+.token.method {
+  color: var(--nebruma-function);
+  font-weight: normal;
+}
+
+.token.class-name,
+.token.maybe-class-name,
+.token.type,
+.token.type-definition {
+  color: var(--nebruma-type);
+}
+
+.token.parameter {
+  color: var(--nebruma-param);
+  font-style: italic;
+}
+
+.token.string,
+.token.char,
+.token.template-string,
+.token.attr-value,
+.token.string-property {
+  color: var(--nebruma-string);
+}
+
+.token.escape,
+.token.regex {
+  color: var(--nebruma-escape);
+}
+
+.token.number,
+.token.boolean,
+.token.constant,
+.token.symbol {
+  color: var(--nebruma-number);
+}
+
+.token.property,
+.token.property-access {
+  color: var(--nebruma-property);
+}
+
+.token.builtin {
+  color: var(--nebruma-builtin);
+}
+
+.token.operator,
+.token.arrow {
+  color: var(--nebruma-operator);
+}
+
+.token.variable {
+  color: var(--nebruma-variable);
+}
+
+.token.tag,
+.token.selector {
+  color: var(--nebruma-tag);
+}
+
+.token.attr-name {
+  color: var(--nebruma-attr);
+}
+
+.token.decorator,
+.token.annotation,
+.token.meta,
+.token.directive,
+.token.macro {
+  color: var(--nebruma-meta);
+}
+
+.token.title,
+.token.heading,
+.token.important {
+  color: var(--nebruma-heading);
+}
+
+.token.important {
+  color: var(--nebruma-exception);
+  font-weight: bold;
+}
+
+.token.url,
+.token.link,
+.language-css .token.string,
+.style .token.string {
+  color: var(--nebruma-link);
+}
+
+.token.inserted {
+  color: var(--nebruma-added);
+  background: var(--nebruma-added-bg);
+}
+
+.token.deleted {
+  color: var(--nebruma-removed);
+  background: var(--nebruma-removed-bg);
+}
+
+.token.changed {
+  color: var(--nebruma-changed);
+}
+
+.token.entity {
+  color: var(--nebruma-escape);
+  cursor: help;
+}
+
+.token.bold {
+  font-weight: bold;
+}
+
+.token.italic {
+  font-style: italic;
+}
