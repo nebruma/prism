@@ -27,7 +27,7 @@
   "homepage": "https://nebruma.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nebruma/prism.git"
+    "url": "git+https://github.com/nebruma/prism.git"
   },
   "author": "Denis Ciccale",
   "scripts": {
