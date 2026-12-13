@@ -12,7 +12,19 @@ A dark, vibrant space colour scheme for [Prism.js](https://prismjs.com), with a 
 
 ## Install
 
-Include one of the stylesheets in your HTML `<head>` (or import it in your bundler):
+Install the package with npm and import the adaptive stylesheet in your bundler.
+
+```sh
+npm install @nebruma/prism
+```
+
+```js
+import "@nebruma/prism";
+```
+
+For a fixed theme, use `@nebruma/prism/dark` or `@nebruma/prism/light` instead.
+
+For plain HTML, copy the `themes/` directory and link the stylesheet in your document head.
 
 ```html
 <!-- Automatic dark/light -->
